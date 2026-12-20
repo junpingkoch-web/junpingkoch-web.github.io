@@ -51,5 +51,4 @@ https://junpingkoch-web.github.io/watch-guide-blog/
 Every tool solves one concrete, real-world problem the author encountered personally, and was
 built with AI-assisted development (Claude Code) — code and copy are AI-drafted, fact-checking
 and editorial decisions are the author's own. All tools run client-side: no account, no
-server-side storage of personal data, no paid tier. Content is trilingual (Chinese, English,
-German) on every tool page.
+server-side storage of personal data, no paid tier. Most tool pages are trilingual (Chinese, English, German); Zodiac & Stars and Countdown Studio are bilingual (EN/DE), and the blog publishes in Chinese and English.

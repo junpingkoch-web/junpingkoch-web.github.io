@@ -1,80 +1,104 @@
-/* Junping Koch — Swiss Editorial / Modern Bento Design System (Zero-Build Vanilla CSS) */
+/* Junping Koch — Geneva Warm Sand & Gold Swiss Editorial Design System (Zero-Build Vanilla CSS) */
 
 :root {
-  --bg: #ECEFF4;
+  --bg: #F6F4EF;
   --surface: #FFFFFF;
-  --surface-muted: #F4F6FA;
-  --border: #D6DCE5;
-  --border-strong: #B8C2D1;
-  --ink: #17202E;
-  --ink-soft: #525C6B;
-  --accent: #22324F;
-  --accent-strong: #131D30;
-  --accent-tint: #E6ECF5;
-  --btn-bg: #1E304F;
-  --btn-bg-hover: #13213A;
+  --surface-muted: #EFECE5;
+  --border: #DDD7CB;
+  --border-strong: #C4BBA9;
+  --ink: #1F1D1B;
+  --ink-soft: #59544D;
+  --accent: #7A5A22;
+  --accent-strong: #2C2A29;
+  --accent-tint: #F3ECE0;
+  --btn-bg: #2C2A29;
+  --btn-bg-hover: #1A1817;
   --btn-ink: #FFFFFF;
-  --shadow-sm: 0 1px 2px rgba(19, 29, 48, 0.04);
-  --shadow-md: 0 6px 20px -8px rgba(19, 29, 48, 0.12);
+  --cookie-bg: #242220;
+  --cookie-ink: #F6F4EF;
+  --cookie-border: #3E3A35;
+  --cookie-reject-border: #8B8378;
+  --cookie-reject-hover: #C4BBA9;
+  --cookie-accept-bg: #C6A154;
+  --cookie-accept-hover: #D6B46B;
+  --cookie-accept-ink: #171512;
+  --shadow-sm: 0 1px 2px rgba(31, 29, 27, 0.05);
+  --shadow-md: 0 8px 22px -8px rgba(31, 29, 27, 0.14);
   --radius-sm: 8px;
   --radius-md: 12px;
   --radius-lg: 16px;
   --font-display: ui-serif, Georgia, "Iowan Old Style", "Noto Serif SC", "Songti SC", serif;
   --font-body: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
-  --cat-featured: #1E304F;
-  --cat-everyday: #3B528B;
-  --cat-travel: #2E6A54;
-  --cat-watch: #7D5E26;
-  --cat-blog: #5E3F69;
+  --cat-featured: #8C6A2E;
+  --cat-everyday: #4E5D6C;
+  --cat-travel: #2F5D50;
+  --cat-watch: #9C7228;
+  --cat-blog: #6E495A;
   color-scheme: light;
 }
 
 :root[data-theme="dark"] {
-  --bg: #111620;
-  --surface: #19202D;
-  --surface-muted: #20293A;
-  --border: #2D374A;
-  --border-strong: #3E4C66;
-  --ink: #E8ECF3;
-  --ink-soft: #9CA6B8;
-  --accent: #8BA9D6;
-  --accent-strong: #C8D8F0;
-  --accent-tint: #222D40;
-  --btn-bg: #2E4E82;
-  --btn-bg-hover: #3B62A0;
-  --btn-ink: #FFFFFF;
-  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.28);
-  --shadow-md: 0 10px 26px -10px rgba(0, 0, 0, 0.45);
-  --cat-featured: #8BA9D6;
-  --cat-everyday: #7E9BE0;
-  --cat-travel: #64B596;
-  --cat-watch: #D4B06A;
-  --cat-blog: #B690C4;
+  --bg: #151412;
+  --surface: #1E1C19;
+  --surface-muted: #282521;
+  --border: #38332C;
+  --border-strong: #4F483E;
+  --ink: #F2EFE9;
+  --ink-soft: #B2AAA0;
+  --accent: #D4B26A;
+  --accent-strong: #F2E3C2;
+  --accent-tint: #2E281E;
+  --btn-bg: #C6A154;
+  --btn-bg-hover: #D6B46B;
+  --btn-ink: #171512;
+  --cookie-bg: #1E1C19;
+  --cookie-ink: #F2EFE9;
+  --cookie-border: #38332C;
+  --cookie-reject-border: #7A7268;
+  --cookie-reject-hover: #B2AAA0;
+  --cookie-accept-bg: #C6A154;
+  --cookie-accept-hover: #D6B46B;
+  --cookie-accept-ink: #171512;
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.30);
+  --shadow-md: 0 10px 26px -10px rgba(0, 0, 0, 0.48);
+  --cat-featured: #D4B26A;
+  --cat-everyday: #96AFC7;
+  --cat-travel: #6DB89E;
+  --cat-watch: #DFB76A;
+  --cat-blog: #C89BB0;
   color-scheme: dark;
 }
 
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
-    --bg: #111620;
-    --surface: #19202D;
-    --surface-muted: #20293A;
-    --border: #2D374A;
-    --border-strong: #3E4C66;
-    --ink: #E8ECF3;
-    --ink-soft: #9CA6B8;
-    --accent: #8BA9D6;
-    --accent-strong: #C8D8F0;
-    --accent-tint: #222D40;
-    --btn-bg: #2E4E82;
-    --btn-bg-hover: #3B62A0;
-    --btn-ink: #FFFFFF;
-    --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.28);
-    --shadow-md: 0 10px 26px -10px rgba(0, 0, 0, 0.45);
-    --cat-featured: #8BA9D6;
-    --cat-everyday: #7E9BE0;
-    --cat-travel: #64B596;
-    --cat-watch: #D4B06A;
-    --cat-blog: #B690C4;
+    --bg: #151412;
+    --surface: #1E1C19;
+    --surface-muted: #282521;
+    --border: #38332C;
+    --border-strong: #4F483E;
+    --ink: #F2EFE9;
+    --ink-soft: #B2AAA0;
+    --accent: #D4B26A;
+    --accent-strong: #F2E3C2;
+    --accent-tint: #2E281E;
+    --btn-bg: #C6A154;
+    --btn-bg-hover: #D6B46B;
+    --btn-ink: #171512;
+    --cookie-bg: #1E1C19;
+    --cookie-ink: #F2EFE9;
+    --cookie-border: #38332C;
+    --cookie-reject-border: #7A7268;
+    --cookie-reject-hover: #B2AAA0;
+    --cookie-accept-bg: #C6A154;
+    --cookie-accept-hover: #D6B46B;
+    --cookie-accept-ink: #171512;
+    --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.30);
+    --shadow-md: 0 10px 26px -10px rgba(0, 0, 0, 0.48);
+    --cat-featured: #D4B26A;
+    --cat-everyday: #96AFC7;
+    --cat-travel: #6DB89E;
+    --cat-watch: #DFB76A;
+    --cat-blog: #C89BB0;
     color-scheme: dark;
   }
 }
@@ -837,33 +861,6 @@ img {
   transform: scale(1.03);
 }
 
-.svg-cover {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 10px;
-  aspect-ratio: 3 / 2;
-  background: linear-gradient(160deg, var(--surface-muted) 0%, var(--accent-tint) 100%);
-  border-bottom: 1px solid var(--border);
-  color: var(--accent);
-  text-decoration: none;
-  padding: 20px;
-}
-
-.svg-cover svg {
-  width: 112px;
-  height: 76px;
-}
-
-.svg-cover-label {
-  font-size: 11.5px;
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.08em;
-  color: var(--ink-soft);
-}
-
 .bento-body {
   padding: 20px 22px 20px;
   display: flex;
@@ -1430,9 +1427,9 @@ details.bento-details[open] > summary {
   right: 0;
   bottom: 0;
   z-index: 99999;
-  background: #1B2230;
-  color: #EEF2F7;
-  border-top: 1px solid #323E54;
+  background: var(--cookie-bg);
+  color: var(--cookie-ink);
+  border-top: 1px solid var(--cookie-border);
   padding: 14px 18px;
   font-family: var(--font-body);
   font-size: 13.5px;
@@ -1471,22 +1468,23 @@ details.bento-details[open] > summary {
 
 .cookie-btn--reject {
   background: transparent;
-  border: 1px solid #6B768B;
-  color: #EEF2F7;
+  border: 1px solid var(--cookie-reject-border);
+  color: var(--cookie-ink);
 }
 
 .cookie-btn--reject:hover {
-  border-color: #AAB4C5;
+  border-color: var(--cookie-reject-hover);
 }
 
 .cookie-btn--accept {
-  background: #2E5ED6;
-  border: 1px solid #2E5ED6;
-  color: #FFFFFF;
+  background: var(--cookie-accept-bg);
+  border: 1px solid var(--cookie-accept-bg);
+  color: var(--cookie-accept-ink);
 }
 
 .cookie-btn--accept:hover {
-  background: #244FB8;
+  background: var(--cookie-accept-hover);
+  border-color: var(--cookie-accept-hover);
 }
 
 @media (max-width: 480px) {

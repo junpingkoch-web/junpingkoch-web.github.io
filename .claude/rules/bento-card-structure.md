@@ -10,7 +10,7 @@ paths:
 ## DOM 结构（2026-12-20 瑞士极简版更新）
 `.bento-card`（放进对应 `.bento-category` 下的 `.bento-grid--2` 或 `.bento-grid--3`）：
 - 封面 `.bento-thumb-link`（`<a>` 包 `<img>`，统一 `aspect-ratio: 3/2`，`object-fit: cover`）——不要留空占位或用与摄影卡片风格脱节的简陋占位图
-- `.bento-body` 内含：`.bento-meta-row`（单语 `.bento-caption` + `.lang-badge`）→ `<h3 class="bento-title">`（单语 `[data-lang="de|en|zh"]` 切换，无多余 Emoji）→ 单语 `.bento-desc` → `.bento-actions`（`.btn-primary` 主按钮，`#1E304F` 浅色 / `#2E4E82` 深色 + 白字，确保对比度 ≥ 7:1）→ `<details class="bento-details">` 包住完整三语说明与使用步骤
+- `.bento-body` 内含：`.bento-meta-row`（单语 `.bento-caption` + `.lang-badge`）→ `<h3 class="bento-title">`（单语 `[data-lang="de|en|zh"]` 切换，无多余 Emoji）→ 单语 `.bento-desc` → `.bento-actions`（`.btn-primary` 主按钮，`#2C2A29` 浅色 + 白字 / `#C6A154` 深色 + `#171512` 深字，确保对比度 ≥ 7:1）→ `<details class="bento-details">` 包住完整三语说明与使用步骤
 - 标题层级：卡片标题必须是 `<h3>`（分类标题是 `<h2>`，页面标题是 `<h1>`）
 
 ## 三语切换与防闪白机制

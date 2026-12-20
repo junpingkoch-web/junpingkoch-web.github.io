@@ -9,7 +9,7 @@
 
 ## 文件结构
 - `index.html` — 首页，双入口分流 Hero + 平衡 Bento 卡片网格（14 项一览与下方卡片 100% 对应）
-- `site.css` / `site.js` — 2026-12-20 新增零构建共享样式与控制器（瑞士极简风配色令牌、手动 `[data-theme]` 浅/深色切换、`DE / EN / ZH` 三语切换 `siteLang` 持久化与浏览器语言自动匹配兜底 `de`、移动端汉堡菜单、单语响应式 Cookie 横幅）
+- `site.css` / `site.js` — 2026-12-20 新增零构建共享样式与控制器（日内瓦暖沙金瑞士编辑风配色令牌：浅色 `#F6F4EF` / `#2C2A29` / 强调金 `#7A5A22`，深色 `#151412` / `#C6A154`；手动 `[data-theme]` 浅/深色切换、`DE / EN / ZH` 三语切换 `siteLang` 持久化与浏览器语言自动匹配兜底 `de`、移动端汉堡菜单、单语响应式 Cookie 横幅）
 - `about.html` / `tech-sales.html` / `contact.html` / `privacy.html` / `terms.html` / `impressum.html` — 共享 `site.css` + `site.js` 的核心静态子页；统一页脚含 `LinkedIn` / `GitHub` / `Email` / `Buy Me a Coffee`（`https://www.buymeacoffee.com/junping.koch`）
 - `images/` — 卡片配图（统一 3:2 比例；`personal-finance-planner.jpg` 为 2026-12-20 生成的瑞士极简桌面摄影封面）
 - `ads.txt` — 真实 AdSense publisher 行，可直接复用，不是占位符
@@ -71,11 +71,7 @@ swiss-city-guide、ai-resume-builder 等），每个工具都是零构建静态�
   避免重新踩已经踩过的坑（如 `align-items:start` 的图片对齐问题、`hidden` 属性被 `display:flex` 覆盖的坑）
 - **颜色/视觉方向的选择权在用户**：如果要改配色，提供 3-4 个带 hex 值的命名方案通过选择题问用户，不要单方面替用户决定
 - **下载任何素材前需要用户明确同意**：说明文件名、来源、大小，在浏览器里截图确认后再保存到本地
-- **零 JS 折叠/展开交互，用 checkbox+label 技巧**：导航栏汉堡菜单（`#nav-toggle`）和首页简介折叠
-  （`#bio-toggle`）都是这个模式——`<input type="checkbox">` 放在 `<body>` 早期位置，配对的
-  `<label for="...">` 当触发器，用 `~` 兄弟选择器控制目标区域的 `display`。checkbox 要用
-  "视觉隐藏但可聚焦"的写法（`position:absolute; width:1px; height:1px; clip:rect(0,0,0,0);`），
-  不要直接 `display:none`——否则键盘用户 Tab 不到，无法用空格键触发
+- **导航与折叠交互**：移动端汉堡菜单由 `site.js` 控制 `#nav-menu-btn`（切换 `.site-nav.is-open`、同步 `aria-expanded` 并支持 `Escape` 键关闭）；首页工具卡片详情使用原生 `<details class="bento-details">` 折叠展开（无需额外 JS）。
 - **法律页面（Impressum 等）联系方式含哪些信息，要先问用户**：姓名/邮箱/地址暴露程度是用户自己的
   隐私决定，不要替用户决定要不要公开地址
 - **Unsplash 浏览器自动化时好时坏**：曾经出现连续多次 `navigate` 被拒绝、标签页无故关闭、
