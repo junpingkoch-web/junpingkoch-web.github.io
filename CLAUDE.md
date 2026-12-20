@@ -8,11 +8,13 @@
 - 部署：改完直接 `git push`，GitHub Pages 自动重新发布，没有构建步骤
 
 ## 文件结构
-- `index.html` — 首页，bento 卡片网格
-- `about.html` / `contact.html` / `privacy.html` / `terms.html` — 信任页
-- `images/` — 卡片配图（来自 Unsplash，免授权费）
+- `index.html` — 首页，双入口分流 Hero + 平衡 Bento 卡片网格（14 项一览与下方卡片 100% 对应）
+- `site.css` / `site.js` — 2026-12-20 新增零构建共享样式与控制器（瑞士极简风配色令牌、手动 `[data-theme]` 浅/深色切换、`DE / EN / ZH` 三语切换 `siteLang` 持久化与浏览器语言自动匹配兜底 `de`、移动端汉堡菜单、单语响应式 Cookie 横幅）
+- `about.html` / `tech-sales.html` / `contact.html` / `privacy.html` / `terms.html` / `impressum.html` — 共享 `site.css` + `site.js` 的核心静态子页；统一页脚含 `LinkedIn` / `GitHub` / `Email` / `Buy Me a Coffee`（`https://www.buymeacoffee.com/junping.koch`）
+- `images/` — 卡片配图（统一 3:2 比例；`personal-finance-planner.jpg` 为 2026-12-20 生成的瑞士极简桌面摄影封面）
 - `ads.txt` — 真实 AdSense publisher 行，可直接复用，不是占位符
 - `sitemap.xml` — **不要手工编辑**，改用 `generate_sitemap.py` 重新生成（见下）
+- `llms.txt` — 同步记录全部 14 项工具与博客入口（新增工具或扩展 `zodiac-stars` 年份时同步更新）
 - `generate_sitemap.py` — 2026-09-02 新增，一键重生成 `sitemap.xml`。这是全站唯一真正生效的
   sitemap（`robots.txt` 只声明了根仓库这份 + `watch-guide-blog` 自己 Hugo 生成的那份，其余每个
   sibling 工具仓库自己的 `sitemap.xml` 都没被任何 robots.txt 引用，等于死文件，不用管）。
