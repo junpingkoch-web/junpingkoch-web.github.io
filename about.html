@@ -1,136 +1,189 @@
 <!DOCTYPE html>
-<html lang="de">
+<html lang="de" data-lang="de">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Über mich · About Me · 关于我 — Junping Koch</title>
-<meta name="description" content="Wer hinter den Web-Tools steht: Uhren-Einzelhandel, jetzt AI &amp; Tech Sales. Who is behind these tools. 关于我：从瑞士手表零售转型AI销售。">
-<meta name="robots" content="index, follow">
-<link rel="canonical" href="https://junpingkoch-web.github.io/about.html">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%E2%9C%A8%3C/text%3E%3C/svg%3E">
-<meta property="og:type" content="profile">
-<meta property="og:title" content="Über mich · About Me · 关于我 — Junping Koch">
-<meta property="og:description" content="Wer hinter den kostenlosen Web-Tools von Junping Koch steht: Hintergrund im Schweizer Luxusuhren-Einzelhandel, KI-gestützte Entwicklung, keine Firma, keine Nutzerkonten. Who's behind Junping Koch's free web tools. 关于本站及其运营者。">
-<meta property="og:url" content="https://junpingkoch-web.github.io/about.html">
-<meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="Über mich · About Me · 关于我 — Junping Koch">
-<meta name="twitter:description" content="Wer hinter den kostenlosen Web-Tools von Junping Koch steht: Hintergrund im Schweizer Luxusuhren-Einzelhandel, KI-gestützte Entwicklung, keine Firma, keine Nutzerkonten.">
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('consent', 'default', {
-    'ad_storage': 'denied', 'ad_user_data': 'denied', 'ad_personalization': 'denied',
-    'analytics_storage': 'denied', 'wait_for_update': 500
-  });
-  (function(){
-    var KEY='cookieConsent', saved=localStorage.getItem(KEY);
-    function apply(g){ gtag('consent','update',{ad_storage:g?'granted':'denied',ad_user_data:g?'granted':'denied',ad_personalization:g?'granted':'denied',analytics_storage:g?'granted':'denied'}); }
-    if (saved==='granted') { apply(true); }
-    else if (saved!=='denied') {
-      document.addEventListener('DOMContentLoaded', function(){
-        var b=document.createElement('div');
-        b.style.cssText='position:fixed;left:0;right:0;bottom:0;z-index:99999;background:#20242e;color:#eef1f6;padding:14px 18px;font:14px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;box-shadow:0 -2px 12px rgba(0,0,0,.25);';
-        b.innerHTML='<span style="flex:1;min-width:240px;">本站使用 Cookie 用于统计访问与展示广告 · This site uses cookies for analytics and ads · Diese Website nutzt Cookies für Statistik und Werbung</span><span style="display:flex;gap:8px;flex-shrink:0;"><button id="cc-reject" style="background:transparent;border:1px solid #5c6472;color:#eef1f6;padding:8px 14px;border-radius:6px;cursor:pointer;">仅必要 · Essential only · Nur essenziell</button><button id="cc-accept" style="background:#2f6fed;border:none;color:#fff;padding:8px 14px;border-radius:6px;cursor:pointer;font-weight:600;">接受 · Accept · Akzeptieren</button></span>';
-        document.body.appendChild(b);
-        document.getElementById('cc-accept').onclick=function(){ localStorage.setItem(KEY,'granted'); apply(true); b.remove(); };
-        document.getElementById('cc-reject').onclick=function(){ localStorage.setItem(KEY,'denied'); b.remove(); };
-      });
-    }
-  })();
-</script>
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-7LZZQ43QD6"></script>
-<script>
-  gtag('js', new Date());
-  gtag('config', 'G-7LZZQ43QD6');
-</script>
-<style>
-  :root{
-    --bg:#E9ECF1; --surface:#F5F7FA; --border:#D5DBE3; --ink:#1F2733; --ink-soft:#5C6472;
-    --accent:#2B3A55; --accent-strong:#16202F;
-    --font-display: ui-serif, Georgia, "Iowan Old Style", "Noto Serif SC", "Songti SC", serif;
-    --font-body: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
-  }
-  @media (prefers-color-scheme: dark){
-    :root{ --bg:#141821; --surface:#1C222E; --border:#2E3648; --ink:#E7EAF0; --ink-soft:#98A2B3; --accent:#7C93B8; --accent-strong:#AEC2E0; }
-  }
-  *{ box-sizing:border-box; }
-  body{ margin:0; background:var(--bg); color:var(--ink); font-family:var(--font-body); line-height:1.65; }
-  .wrap{ max-width:760px; margin:0 auto; padding:56px 20px 64px; }
-  .bento-card{ background:var(--surface); border:1px solid var(--border); border-radius:14px; box-shadow:0 1px 2px rgba(0,0,0,.04); overflow:hidden; margin-bottom:24px; }
-  .bento-body{ padding:32px 32px 28px; }
-  h1{ font-family:var(--font-display); font-size:clamp(24px,4vw,32px); margin:0 0 18px; color:var(--accent-strong); text-align:center; }
-  .about-identity{ text-align:center; margin-bottom:24px; }
-  .about-logo{ width:110px; height:auto; margin:0 auto 14px; display:block; }
-  .about-tagline{ font-size:14px; font-weight:700; color:var(--ink-soft); margin:0 0 14px; }
-  .hero-tags{ display:flex; flex-wrap:wrap; gap:8px; justify-content:center; margin:0 0 14px; }
-  .hero-tag{
-    display:inline-flex; align-items:center; gap:5px; font-size:12px; font-weight:700;
-    color:var(--ink-soft); background:var(--bg); border:1px solid var(--border);
-    border-radius:999px; padding:5px 11px; white-space:nowrap;
-  }
-  .hero-tag-icon{ font-size:13px; line-height:1; }
-  .hero-slogan{ font-size:12.5px; font-weight:700; color:var(--accent-strong); letter-spacing:.02em; margin:0; }
-  .lang-label{ font-size:11.5px; font-weight:700; text-transform:uppercase; letter-spacing:.05em; color:var(--ink-soft); margin:22px 0 8px; }
-  .lang-label:first-of-type{ margin-top:0; }
-  p{ margin:0 0 12px; font-size:15px; max-width:66ch; }
-  p:last-child{ margin-bottom:0; }
-  p.en{ font-style:italic; color:var(--ink-soft); }
-  .back{ display:inline-block; margin-bottom:20px; font-size:13.5px; font-weight:700; color:var(--accent-strong); text-decoration:none; }
-  .back:hover{ text-decoration:underline; }
-  nav.legal-nav{ display:flex; flex-wrap:wrap; gap:14px; justify-content:center; font-size:13px; margin:8px 0 28px; }
-  nav.legal-nav a{ color:var(--ink-soft); text-decoration:none; }
-  nav.legal-nav a:hover{ color:var(--accent-strong); text-decoration:underline; }
-  nav.legal-nav a.current{ color:var(--accent-strong); font-weight:700; }
-  footer{ text-align:center; font-size:12.5px; color:var(--ink-soft); }
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Über mich · About Me · 关于我 — Junping Koch</title>
+  <meta name="title-de" content="Über mich — Junping Koch">
+  <meta name="title-en" content="About Me — Junping Koch">
+  <meta name="title-zh" content="关于我 — Junping Koch">
+  <meta name="description" content="Wer hinter den Web-Tools steht: Uhren-Einzelhandel, jetzt AI &amp; Tech Sales. Who is behind these tools. 关于我：从瑞士手表零售转型AI销售。">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://junpingkoch-web.github.io/about.html">
+  <link rel="icon" type="image/png" href="images/favicon-logo.png">
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Über mich · About Me · 关于我 — Junping Koch">
+  <meta property="og:description" content="Wer hinter den kostenlosen Web-Tools von Junping Koch steht: Hintergrund im Schweizer Luxusuhren-Einzelhandel, KI-gestützte Entwicklung, keine Firma, keine Nutzerkonten. Who's behind Junping Koch's free web tools. 关于本站及其运营者。">
+  <meta property="og:url" content="https://junpingkoch-web.github.io/about.html">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Über mich · About Me · 关于我 — Junping Koch">
+  <meta name="twitter:description" content="Wer hinter den kostenlosen Web-Tools von Junping Koch steht: Hintergrund im Schweizer Luxusuhren-Einzelhandel, KI-gestützte Entwicklung, keine Firma, keine Nutzerkonten.">
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('consent', 'default', {
+      'ad_storage': 'denied', 'ad_user_data': 'denied', 'ad_personalization': 'denied',
+      'analytics_storage': 'denied', 'wait_for_update': 500
+    });
+    window.__applyCookieConsent = function(g){
+      var v = g ? 'granted' : 'denied';
+      gtag('consent', 'update', { ad_storage: v, ad_user_data: v, ad_personalization: v, analytics_storage: v });
+    };
+    try {
+      if (localStorage.getItem('cookieConsent') === 'granted') { window.__applyCookieConsent(true); }
+    } catch (e) {}
+  </script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-7LZZQ43QD6"></script>
+  <script>
+    gtag('js', new Date());
+    gtag('config', 'G-7LZZQ43QD6');
+  </script>
+  <script>
+    (function(){
+      var root = document.documentElement;
+      try {
+        var l = localStorage.getItem('siteLang');
+        if (l !== 'de' && l !== 'en' && l !== 'zh') {
+          var n = (navigator.language || '').toLowerCase();
+          l = n.indexOf('zh') === 0 ? 'zh' : (n.indexOf('en') === 0 ? 'en' : 'de');
+        }
+        root.setAttribute('data-lang', l);
+        root.setAttribute('lang', l);
+        var t = localStorage.getItem('siteTheme');
+        if (t === 'dark' || t === 'light') { root.setAttribute('data-theme', t); }
+      } catch (e) { root.setAttribute('data-lang', 'de'); }
+    })();
+  </script>
+  <link rel="stylesheet" href="site.css">
 </head>
 <body>
-<div class="wrap">
-  <a class="back" href="index.html">← Zur Startseite · Back to home · 返回首页</a>
 
-  <header class="bento-card">
-    <div class="bento-body">
+  <nav class="site-nav" aria-label="Primary navigation">
+    <div class="site-nav-inner">
+      <a class="brand" href="index.html">
+        <img class="brand-logo" src="images/logo-icon.png" alt="" width="500" height="353">
+        <span class="brand-text">Junping Koch</span>
+      </a>
+      <ul class="nav-links" id="primary-nav-links">
+        <li><a href="index.html#tools"><span data-lang="de">Tools</span><span data-lang="en">Tools</span><span data-lang="zh">工具</span></a></li>
+        <li><a href="index.html#watch"><span data-lang="de">Uhren</span><span data-lang="en">Watches</span><span data-lang="zh">腕表</span></a></li>
+        <li><a href="index.html#blog"><span data-lang="de">Blog</span><span data-lang="en">Blog</span><span data-lang="zh">博客</span></a></li>
+        <li><a href="tech-sales.html"><span data-lang="de">AI &amp; Tech Sales</span><span data-lang="en">AI &amp; Tech Sales</span><span data-lang="zh">AI 销售转型</span></a></li>
+        <li><a class="is-current" href="about.html"><span data-lang="de">Über mich</span><span data-lang="en">About</span><span data-lang="zh">关于我</span></a></li>
+        <li><a href="contact.html"><span data-lang="de">Kontakt</span><span data-lang="en">Contact</span><span data-lang="zh">联系</span></a></li>
+      </ul>
+      <div class="nav-controls">
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" class="lang-btn" data-set-lang="de" aria-pressed="false">DE</button>
+          <button type="button" class="lang-btn" data-set-lang="en" aria-pressed="false">EN</button>
+          <button type="button" class="lang-btn" data-set-lang="zh" aria-pressed="false">ZH</button>
+        </div>
+        <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Toggle color theme" aria-pressed="false">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+        </button>
+        <button type="button" id="nav-menu-btn" class="nav-menu-btn" aria-label="Toggle menu" aria-expanded="false" aria-controls="primary-nav-links">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <div class="wrap--narrow">
+    <a class="back-link" href="index.html">
+      <span data-lang="de">← Zur Startseite</span>
+      <span data-lang="en">← Back to home</span>
+      <span data-lang="zh">← 返回首页</span>
+    </a>
+
+    <header class="page-card">
       <div class="about-identity">
         <img class="about-logo" src="images/logo-icon.png" alt="Junping Koch" width="500" height="353">
-        <p class="about-tagline">AI Sales Development · Ex-Watch Advisor</p>
-        <div class="hero-tags">
-          <span class="hero-tag" title="Luxus-Einzelhandel · Luxury Retail · 高端零售"><span class="hero-tag-icon">⌚</span>Luxury Retail</span>
-          <span class="hero-tag" title="Kundenerfolg · Client Success · 客户成功"><span class="hero-tag-icon">🤝</span>Client Success</span>
-          <span class="hero-tag" title="Technologie · Technology · 科技"><span class="hero-tag-icon">🤖</span>Technology</span>
-          <span class="hero-tag" title="Globale Denkweise · Global Mindset · 全球视野"><span class="hero-tag-icon">🌍</span>Global Mindset</span>
-          <span class="hero-tag" title="Schweizer Qualität · Swiss Quality · 瑞士品质"><span class="hero-tag-icon">🏔️</span>Swiss Quality</span>
+        <div class="pill-list" style="margin:0;">
+          <span class="pill">Luxury Retail</span>
+          <span class="pill">Client Success</span>
+          <span class="pill">AI &amp; Web Products</span>
+          <span class="pill">DE / EN / ZH</span>
+          <span class="pill">Switzerland</span>
         </div>
-        <p class="hero-slogan">Menschen, Technologie &amp; Chancen verbinden · Connecting People, Technology &amp; Opportunities · 连接人、科技与机遇</p>
       </div>
-      <h1>Über mich · About Me · 关于我</h1>
 
-      <p class="lang-label">Deutsch</p>
-      <p>Ich bin Junping Koch und betreibe diese Sammlung kleiner Web-Tools als persönliches Projekt — kein Unternehmen, kein Team, keine Investoren dahinter. Hauptberuflich arbeite ich als Client Advisor im Schweizer Luxusuhren-Einzelhandel (u. a. bei Bucherer und Swatch) und befinde mich aktuell im Übergang in den Bereich AI &amp; Tech Sales.</p>
-      <p>Jedes Tool auf dieser Seite ist aus einer konkreten Alltagssituation entstanden — sei es die Frage, wie viel Mehrwertsteuer man beim Uhrenkauf in Europa zurückbekommt, oder wie man ein Meeting über mehrere Zeitzonen hinweg plant. Ich entwickle die Tools selbst mit modernen Web-Technologien und KI-gestützten Entwicklungswerkzeugen (u. a. Claude Code) — das bedeutet, Code und Texte entstehen mit KI-Unterstützung, Auswahl, Faktenprüfung und redaktionelle Entscheidungen liegen aber bei mir.</p>
-      <p>Alle Tools laufen vollständig im Browser: keine Anmeldung, kein Konto, keine serverseitige Speicherung persönlicher Daten. Die Seite finanziert sich über Werbung (Google AdSense) und freiwillige Unterstützung über „Buy Me a Coffee" — dadurch bleibt der Zugang für alle kostenlos.</p>
+      <h1>
+        <span data-lang="de">Über mich</span>
+        <span data-lang="en">About Me</span>
+        <span data-lang="zh">关于我</span>
+      </h1>
+      <p class="page-subtitle">
+        <span data-lang="de">AI &amp; Tech Sales · Ehem. Luxusuhren-Beraterin (Schweiz)</span>
+        <span data-lang="en">AI &amp; Tech Sales · Ex-Swiss Luxury Watch Advisor</span>
+        <span data-lang="zh">AI 与科技销售 · 前瑞士高端腕表顾问</span>
+      </p>
 
-      <p class="lang-label">English</p>
-      <p class="en">I'm Junping Koch, and I run this collection of small web tools as a personal project — no company, no team, no investors behind it. My main job is as a Client Advisor in Swiss luxury watch retail (including Bucherer and Swatch), and I'm currently transitioning into AI &amp; Tech Sales.</p>
-      <p class="en">Every tool here started from a very concrete everyday situation — figuring out how much VAT you actually get back buying a watch in Europe, or planning a meeting across multiple time zones. I build the tools myself using modern web technologies and AI-assisted development tools (including Claude Code) — meaning code and copy are drafted with AI help, but the choices, fact-checking, and editorial decisions are mine.</p>
-      <p class="en">Every tool runs entirely in your browser: no sign-up, no account, no personal data stored server-side. The site is supported by advertising (Google AdSense) and voluntary "Buy Me a Coffee" contributions — which is what keeps everything free to use.</p>
+      <div data-lang="de">
+        <p>Ich bin Junping Koch und betreibe diese Sammlung kleiner Web-Tools als persönliches Projekt — kein Unternehmen, kein Team, keine Investoren dahinter. Hauptberuflich arbeite ich als Client Advisor im Schweizer Luxusuhren-Einzelhandel (u. a. bei Bucherer und Swatch) und befinde mich aktuell im Übergang in den Bereich AI &amp; Tech Sales.</p>
+        <p>Jedes Tool auf dieser Seite ist aus einer konkreten Alltagssituation entstanden — sei es die Frage, wie viel Mehrwertsteuer man beim Uhrenkauf in Europa zurückbekommt, oder wie man ein Meeting über mehrere Zeitzonen hinweg plant. Ich entwickle die Tools selbst mit modernen Web-Technologien und KI-gestützten Entwicklungswerkzeugen (u. a. Claude Code) — das bedeutet, Code und Texte entstehen mit KI-Unterstützung, Auswahl, Faktenprüfung und redaktionelle Entscheidungen liegen aber bei mir.</p>
+        <p>Alle Tools laufen vollständig im Browser: keine Anmeldung, kein Konto, keine serverseitige Speicherung persönlicher Daten. Die Seite finanziert sich über Werbung (Google AdSense) und freiwillige Unterstützung über „Buy Me a Coffee" — dadurch bleibt der Zugang für alle kostenlos.</p>
+      </div>
 
-      <p class="lang-label">中文</p>
-      <p>我是 Junping Koch，这个小工具合集是我个人的业余项目——背后没有公司、没有团队，也没有投资人。我的主业是瑞士高端腕表零售的客户顾问（曾任职于 Bucherer 和 Swatch），目前正在向 AI 与科技销售（Tech Sales）领域转型。</p>
-      <p>这里的每一个工具，都源自一个具体的生活场景——比如在欧洲买表到底能退回多少增值税，或者如何安排一场跨时区的会议。我使用现代网页技术和 AI 辅助开发工具（包括 Claude Code）自己开发这些工具——也就是说代码和文案由 AI 协助撰写，但内容选择、事实核对和最终决定都由我负责。</p>
-      <p>所有工具都完全在你的浏览器本地运行：无需注册、无需账号，也不会把个人数据存到服务器上。本站通过 Google AdSense 广告和「Buy Me a Coffee」自愿打赏维持运营——这也是所有工具能保持免费的原因。</p>
-    </div>
-  </header>
+      <div data-lang="en">
+        <p>I'm Junping Koch, and I run this collection of small web tools as a personal project — no company, no team, no investors behind it. My main job is as a Client Advisor in Swiss luxury watch retail (including Bucherer and Swatch), and I'm currently transitioning into AI &amp; Tech Sales.</p>
+        <p>Every tool here started from a very concrete everyday situation — figuring out how much VAT you actually get back buying a watch in Europe, or planning a meeting across multiple time zones. I build the tools myself using modern web technologies and AI-assisted development tools (including Claude Code) — meaning code and copy are drafted with AI help, but the choices, fact-checking, and editorial decisions are mine.</p>
+        <p>Every tool runs entirely in your browser: no sign-up, no account, no personal data stored server-side. The site is supported by advertising (Google AdSense) and voluntary "Buy Me a Coffee" contributions — which is what keeps everything free to use.</p>
+      </div>
 
-  <nav class="legal-nav">
-    <a href="index.html">Home · 首页</a>
-    <a class="current" href="about.html">About · 关于</a>
-    <a href="tech-sales.html">AI &amp; Tech Sales</a>
-    <a href="contact.html">Contact · 联系</a>
-    <a href="privacy.html">Privacy · 隐私</a>
-    <a href="terms.html">Terms · 条款</a>
-    <a href="impressum.html">Impressum · 法律声明</a>
-  </nav>
-  <footer>© 2026 Junping Koch</footer>
-</div>
+      <div data-lang="zh">
+        <p>我是 Junping Koch，这个小工具合集是我个人的业余项目——背后没有公司、没有团队，也没有投资人。我的主业是瑞士高端腕表零售的客户顾问（曾任职于 Bucherer 和 Swatch），目前正在向 AI 与科技销售（Tech Sales）领域转型。</p>
+        <p>这里的每一个工具，都源自一个具体的生活场景——比如在欧洲买表到底能退回多少增值税，或者如何安排一场跨时区的会议。我使用现代网页技术和 AI 辅助开发工具（包括 Claude Code）自己开发这些工具——也就是说代码和文案由 AI 协助撰写，但内容选择、事实核对和最终决定都由我负责。</p>
+        <p>所有工具都完全在你的浏览器本地运行：无需注册、无需账号，也不会把个人数据存到服务器上。本站通过 Google AdSense 广告和「Buy Me a Coffee」自愿打赏维持运营——这也是所有工具能保持免费的原因。</p>
+      </div>
+
+      <div class="callout-bar">
+        <p>
+          <span data-lang="de">Haben dir die kostenlosen Tools weitergeholfen? Über eine kleine Unterstützung freue ich mich sehr.</span>
+          <span data-lang="en">Found these free tools helpful? Voluntary support helps keep them online and free for everyone.</span>
+          <span data-lang="zh">如果这些免费小工具帮到了你，欢迎请我喝杯咖啡支持持续维护。</span>
+        </p>
+        <div class="pathway-actions">
+          <a class="btn-primary btn-sm" href="https://www.buymeacoffee.com/junping.koch" target="_blank" rel="noopener">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 8h1a4 4 0 0 1 0 8h-1"/><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/><line x1="6" y1="1" x2="6" y2="4"/><line x1="10" y1="1" x2="10" y2="4"/><line x1="14" y1="1" x2="14" y2="4"/></svg>
+            Buy Me a Coffee
+          </a>
+          <a class="btn-secondary btn-sm" href="tech-sales.html">AI &amp; Tech Sales →</a>
+        </div>
+      </div>
+    </header>
+
+    <footer class="site-footer">
+      <div class="footer-social" aria-label="Social and support links">
+        <a href="https://www.linkedin.com/in/junpingkoch1978" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+          LinkedIn
+        </a>
+        <a href="https://github.com/junpingkoch-web" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+          GitHub
+        </a>
+        <a href="https://outlook.live.com/mail/0/deeplink/compose?to=junping.koch78@outlook.com" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg>
+          Email
+        </a>
+        <a href="https://www.buymeacoffee.com/junping.koch" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 8h1a4 4 0 0 1 0 8h-1"/><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/><line x1="6" y1="1" x2="6" y2="4"/><line x1="10" y1="1" x2="10" y2="4"/><line x1="14" y1="1" x2="14" y2="4"/></svg>
+          Buy Me a Coffee
+        </a>
+      </div>
+      <nav class="legal-nav" aria-label="Footer navigation">
+        <a href="index.html"><span data-lang="de">Startseite</span><span data-lang="en">Home</span><span data-lang="zh">首页</span></a>
+        <a class="is-current" href="about.html"><span data-lang="de">Über mich</span><span data-lang="en">About</span><span data-lang="zh">关于我</span></a>
+        <a href="tech-sales.html"><span data-lang="de">AI &amp; Tech Sales</span><span data-lang="en">AI &amp; Tech Sales</span><span data-lang="zh">AI 销售转型</span></a>
+        <a href="contact.html"><span data-lang="de">Kontakt</span><span data-lang="en">Contact</span><span data-lang="zh">联系</span></a>
+        <a href="privacy.html"><span data-lang="de">Datenschutz</span><span data-lang="en">Privacy</span><span data-lang="zh">隐私政策</span></a>
+        <a href="terms.html"><span data-lang="de">Nutzungsbedingungen</span><span data-lang="en">Terms</span><span data-lang="zh">使用条款</span></a>
+        <a href="impressum.html"><span data-lang="de">Impressum</span><span data-lang="en">Legal Notice</span><span data-lang="zh">法律声明</span></a>
+      </nav>
+      <p class="footer-copy">© 2026 Junping Koch</p>
+    </footer>
+  </div>
+  <script src="site.js" defer></script>
 </body>
 </html>

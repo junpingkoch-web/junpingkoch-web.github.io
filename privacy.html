@@ -1,145 +1,190 @@
 <!DOCTYPE html>
-<html lang="de">
+<html lang="de" data-lang="de">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Datenschutzerklärung · Privacy Policy · 隐私政策 — Junping Koch</title>
-<meta name="description" content="Datenschutzerklärung für die Web-Tools von Junping Koch: Cookies, Google AdSense, Google Analytics, localStorage, keine Nutzerkonten. Privacy policy covering cookies, ads, and analytics. 本站隐私政策：Cookie、广告、统计与本地存储说明。">
-<meta name="robots" content="index, follow">
-<link rel="canonical" href="https://junpingkoch-web.github.io/privacy.html">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%E2%9C%A8%3C/text%3E%3C/svg%3E">
-<meta property="og:type" content="website">
-<meta property="og:title" content="Datenschutzerklärung · Privacy Policy · 隐私政策 — Junping Koch">
-<meta property="og:description" content="Datenschutzerklärung für die Web-Tools von Junping Koch: Cookies, Google AdSense, Google Analytics, localStorage, keine Nutzerkonten. Privacy policy covering cookies, ads, and analytics.">
-<meta property="og:url" content="https://junpingkoch-web.github.io/privacy.html">
-<meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="Datenschutzerklärung · Privacy Policy · 隐私政策 — Junping Koch">
-<meta name="twitter:description" content="Datenschutzerklärung für die Web-Tools von Junping Koch: Cookies, Google AdSense, Google Analytics, localStorage, keine Nutzerkonten.">
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('consent', 'default', {
-    'ad_storage': 'denied', 'ad_user_data': 'denied', 'ad_personalization': 'denied',
-    'analytics_storage': 'denied', 'wait_for_update': 500
-  });
-  (function(){
-    var KEY='cookieConsent', saved=localStorage.getItem(KEY);
-    function apply(g){ gtag('consent','update',{ad_storage:g?'granted':'denied',ad_user_data:g?'granted':'denied',ad_personalization:g?'granted':'denied',analytics_storage:g?'granted':'denied'}); }
-    if (saved==='granted') { apply(true); }
-    else if (saved!=='denied') {
-      document.addEventListener('DOMContentLoaded', function(){
-        var b=document.createElement('div');
-        b.style.cssText='position:fixed;left:0;right:0;bottom:0;z-index:99999;background:#20242e;color:#eef1f6;padding:14px 18px;font:14px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;box-shadow:0 -2px 12px rgba(0,0,0,.25);';
-        b.innerHTML='<span style="flex:1;min-width:240px;">本站使用 Cookie 用于统计访问与展示广告 · This site uses cookies for analytics and ads · Diese Website nutzt Cookies für Statistik und Werbung</span><span style="display:flex;gap:8px;flex-shrink:0;"><button id="cc-reject" style="background:transparent;border:1px solid #5c6472;color:#eef1f6;padding:8px 14px;border-radius:6px;cursor:pointer;">仅必要 · Essential only · Nur essenziell</button><button id="cc-accept" style="background:#2f6fed;border:none;color:#fff;padding:8px 14px;border-radius:6px;cursor:pointer;font-weight:600;">接受 · Accept · Akzeptieren</button></span>';
-        document.body.appendChild(b);
-        document.getElementById('cc-accept').onclick=function(){ localStorage.setItem(KEY,'granted'); apply(true); b.remove(); };
-        document.getElementById('cc-reject').onclick=function(){ localStorage.setItem(KEY,'denied'); b.remove(); };
-      });
-    }
-  })();
-</script>
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-7LZZQ43QD6"></script>
-<script>
-  gtag('js', new Date());
-  gtag('config', 'G-7LZZQ43QD6');
-</script>
-<style>
-  :root{
-    --bg:#E9ECF1; --surface:#F5F7FA; --border:#D5DBE3; --ink:#1F2733; --ink-soft:#5C6472;
-    --accent:#2B3A55; --accent-strong:#16202F;
-    --font-display: ui-serif, Georgia, "Iowan Old Style", "Noto Serif SC", "Songti SC", serif;
-    --font-body: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
-  }
-  @media (prefers-color-scheme: dark){
-    :root{ --bg:#141821; --surface:#1C222E; --border:#2E3648; --ink:#E7EAF0; --ink-soft:#98A2B3; --accent:#7C93B8; --accent-strong:#AEC2E0; }
-  }
-  *{ box-sizing:border-box; }
-  body{ margin:0; background:var(--bg); color:var(--ink); font-family:var(--font-body); line-height:1.65; }
-  .wrap{ max-width:760px; margin:0 auto; padding:56px 20px 64px; }
-  .bento-card{ background:var(--surface); border:1px solid var(--border); border-radius:14px; box-shadow:0 1px 2px rgba(0,0,0,.04); overflow:hidden; margin-bottom:24px; }
-  .bento-body{ padding:32px 32px 28px; }
-  h1{ font-family:var(--font-display); font-size:clamp(24px,4vw,32px); margin:0 0 6px; color:var(--accent-strong); }
-  .updated{ font-size:12.5px; color:var(--ink-soft); margin:0 0 20px; }
-  .lang-label{ font-size:11.5px; font-weight:700; text-transform:uppercase; letter-spacing:.05em; color:var(--ink-soft); margin:24px 0 8px; }
-  .lang-label:first-of-type{ margin-top:0; }
-  h2.section{ font-size:15px; font-weight:700; color:var(--ink); margin:16px 0 6px; }
-  h2.section:first-of-type{ margin-top:0; }
-  p{ margin:0 0 12px; font-size:14.5px; max-width:66ch; }
-  p:last-child{ margin-bottom:0; }
-  p.en{ font-style:italic; color:var(--ink-soft); }
-  a.inline{ color:var(--accent-strong); }
-  .back{ display:inline-block; margin-bottom:20px; font-size:13.5px; font-weight:700; color:var(--accent-strong); text-decoration:none; }
-  .back:hover{ text-decoration:underline; }
-  nav.legal-nav{ display:flex; flex-wrap:wrap; gap:14px; justify-content:center; font-size:13px; margin:8px 0 28px; }
-  nav.legal-nav a{ color:var(--ink-soft); text-decoration:none; }
-  nav.legal-nav a:hover{ color:var(--accent-strong); text-decoration:underline; }
-  nav.legal-nav a.current{ color:var(--accent-strong); font-weight:700; }
-  footer{ text-align:center; font-size:12.5px; color:var(--ink-soft); }
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Datenschutzerklärung · Privacy Policy · 隐私政策 — Junping Koch</title>
+  <meta name="title-de" content="Datenschutzerklärung — Junping Koch">
+  <meta name="title-en" content="Privacy Policy — Junping Koch">
+  <meta name="title-zh" content="隐私政策 — Junping Koch">
+  <meta name="description" content="Datenschutzerklärung für die Web-Tools von Junping Koch: Cookies, Google AdSense, Google Analytics, localStorage, keine Nutzerkonten. Privacy policy covering cookies, ads, and analytics. 本站隐私政策：Cookie、广告、统计与本地存储说明。">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://junpingkoch-web.github.io/privacy.html">
+  <link rel="icon" type="image/png" href="images/favicon-logo.png">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Datenschutzerklärung · Privacy Policy · 隐私政策 — Junping Koch">
+  <meta property="og:description" content="Datenschutzerklärung für die Web-Tools von Junping Koch: Cookies, Google AdSense, Google Analytics, localStorage, keine Nutzerkonten. Privacy policy covering cookies, ads, and analytics.">
+  <meta property="og:url" content="https://junpingkoch-web.github.io/privacy.html">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Datenschutzerklärung · Privacy Policy · 隐私政策 — Junping Koch">
+  <meta name="twitter:description" content="Datenschutzerklärung für die Web-Tools von Junping Koch: Cookies, Google AdSense, Google Analytics, localStorage, keine Nutzerkonten.">
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('consent', 'default', {
+      'ad_storage': 'denied', 'ad_user_data': 'denied', 'ad_personalization': 'denied',
+      'analytics_storage': 'denied', 'wait_for_update': 500
+    });
+    window.__applyCookieConsent = function(g){
+      var v = g ? 'granted' : 'denied';
+      gtag('consent', 'update', { ad_storage: v, ad_user_data: v, ad_personalization: v, analytics_storage: v });
+    };
+    try {
+      if (localStorage.getItem('cookieConsent') === 'granted') { window.__applyCookieConsent(true); }
+    } catch (e) {}
+  </script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-7LZZQ43QD6"></script>
+  <script>
+    gtag('js', new Date());
+    gtag('config', 'G-7LZZQ43QD6');
+  </script>
+  <script>
+    (function(){
+      var root = document.documentElement;
+      try {
+        var l = localStorage.getItem('siteLang');
+        if (l !== 'de' && l !== 'en' && l !== 'zh') {
+          var n = (navigator.language || '').toLowerCase();
+          l = n.indexOf('zh') === 0 ? 'zh' : (n.indexOf('en') === 0 ? 'en' : 'de');
+        }
+        root.setAttribute('data-lang', l);
+        root.setAttribute('lang', l);
+        var t = localStorage.getItem('siteTheme');
+        if (t === 'dark' || t === 'light') { root.setAttribute('data-theme', t); }
+      } catch (e) { root.setAttribute('data-lang', 'de'); }
+    })();
+  </script>
+  <link rel="stylesheet" href="site.css">
 </head>
 <body>
-<div class="wrap">
-  <a class="back" href="index.html">← Zur Startseite · Back to home · 返回首页</a>
 
-  <header class="bento-card">
-    <div class="bento-body">
-      <h1>Datenschutzerklärung · Privacy Policy · 隐私政策</h1>
-      <p class="updated">Stand: August 2026 · Last updated: August 2026 · 最后更新：2026年8月</p>
-
-      <p class="lang-label">Deutsch</p>
-      <p>Diese Website (die Sammlung der unter junpingkoch-web.github.io verlinkten Tools sowie diese Unterseiten) wird von Junping Koch als privates Projekt betrieben. Es gibt keine Nutzerkonten und keine serverseitige Datenbank — alle Tools laufen als statische Seiten direkt in deinem Browser.</p>
-      <h2 class="section">Was gespeichert wird</h2>
-      <p>Deine Sprach- und Layout-Auswahl sowie eventuelle Entwürfe (z. B. im KI-Lebenslauf-Generator) werden ausschließlich im localStorage deines Browsers gespeichert und nie an einen Server übertragen. Du kannst diese Daten jederzeit über die Einstellungen deines Browsers löschen.</p>
-      <h2 class="section">Cookies &amp; Werbung</h2>
-      <p>Diese Website nutzt Google AdSense zur Anzeige von Werbung und Google Analytics (gtag.js) zur anonymisierten Besucherstatistik. Beide Dienste können Cookies setzen und, sofern du zustimmst, Daten zu Werbezwecken verarbeiten. Beim ersten Besuch erscheint ein Cookie-Banner, über das du wählen kannst zwischen „Nur essenziell" (keine Werbe-/Analyse-Cookies) und „Akzeptieren". Deine Wahl wird lokal gespeichert und kann durch Löschen der Browserdaten zurückgesetzt werden. Google verarbeitet dabei Daten gemäß den eigenen Datenschutzrichtlinien; personalisierte Werbung lässt sich unter <a class="inline" href="https://adssettings.google.com" target="_blank" rel="noopener">adssettings.google.com</a> verwalten oder deaktivieren.</p>
-      <h2 class="section">Verantwortlicher</h2>
-      <p>Verantwortlich für die Datenverarbeitung im Sinne der DSGVO ist Junping Koch, erreichbar über die <a class="inline" href="contact.html">Kontaktseite</a>.</p>
-      <h2 class="section">Rechtsgrundlage &amp; deine Rechte (DSGVO)</h2>
-      <p>Die Verarbeitung von Cookie-Daten für Werbung und Analyse erfolgt auf Grundlage deiner Einwilligung (Art. 6 Abs. 1 lit. a DSGVO), die du jederzeit über den Cookie-Banner oder deine Browsereinstellungen widerrufen kannst. Nach der DSGVO hast du das Recht auf Auskunft, Berichtigung, Löschung und Einschränkung der Verarbeitung deiner Daten, das Recht auf Datenübertragbarkeit sowie ein Widerspruchsrecht. Da diese Website ohne Nutzerkonten und ohne serverseitige Datenbank betrieben wird, betreffen diese Rechte in der Praxis vor allem die von Google gemäß dessen eigener Datenschutzrichtlinie verarbeiteten Daten. Du hast außerdem das Recht, dich bei einer Datenschutz-Aufsichtsbehörde zu beschweren.</p>
-      <h2 class="section">Externe Links</h2>
-      <p>Buttons wie „Buy Me a Coffee" oder Links zu LinkedIn/E-Mail führen zu externen Diensten mit eigenen Datenschutzrichtlinien, auf die ich keinen Einfluss habe.</p>
-      <p>Fragen zum Datenschutz beantworte ich gern über die <a class="inline" href="contact.html">Kontaktseite</a>.</p>
-
-      <p class="lang-label">English</p>
-      <p class="en">This website (the collection of tools linked from junpingkoch-web.github.io, and these subpages) is run by Junping Koch as a personal project. There are no user accounts and no server-side database — every tool is a static page that runs directly in your browser.</p>
-      <h2 class="section">What gets stored</h2>
-      <p class="en">Your language and layout choices, and any drafts you create (e.g. in the AI Resume Builder), are stored only in your browser's localStorage and are never sent to a server. You can clear this data anytime through your browser settings.</p>
-      <h2 class="section">Cookies &amp; advertising</h2>
-      <p class="en">This site uses Google AdSense to show ads and Google Analytics (gtag.js) for anonymized visitor statistics. Both can set cookies and, if you consent, process data for advertising purposes. On your first visit you'll see a cookie banner where you can choose "Essential only" (no ad/analytics cookies) or "Accept". Your choice is stored locally and can be reset by clearing your browser data. Google processes this data under its own privacy policies; you can manage or opt out of personalized advertising at <a class="inline" href="https://adssettings.google.com" target="_blank" rel="noopener">adssettings.google.com</a>.</p>
-      <h2 class="section">Data controller</h2>
-      <p class="en">The data controller responsible for processing under the GDPR is Junping Koch, reachable via the <a class="inline" href="contact.html">contact page</a>.</p>
-      <h2 class="section">Legal basis &amp; your rights (GDPR)</h2>
-      <p class="en">Cookie data for advertising and analytics is processed on the basis of your consent (Art. 6(1)(a) GDPR), which you can withdraw at any time via the cookie banner or your browser settings. Under the GDPR you have the right to access, rectify, erase, and restrict the processing of your data, the right to data portability, and the right to object. Since this site runs without user accounts or a server-side database, these rights in practice mainly concern data processed by Google under its own privacy policy. You also have the right to lodge a complaint with a data protection supervisory authority.</p>
-      <h2 class="section">External links</h2>
-      <p class="en">Buttons like "Buy Me a Coffee" or links to LinkedIn/email lead to external services with their own privacy policies, which I have no control over.</p>
-      <p class="en">Happy to answer privacy questions via the <a class="inline" href="contact.html">contact page</a>.</p>
-
-      <p class="lang-label">中文</p>
-      <p>本站（junpingkoch-web.github.io 及其下属所有工具子页面）由 Junping Koch 作为个人项目运营。没有用户账号系统，也没有服务器端数据库——所有工具都是纯静态页面，直接在你的浏览器中运行。</p>
-      <h2 class="section">会保存什么</h2>
-      <p>你选择的语言、排版偏好，以及你在使用某些工具（例如 AI 简历生成器）时产生的草稿，只会保存在你浏览器本地的 localStorage 中，不会被传输到任何服务器。你可以随时通过浏览器设置清除这些数据。</p>
-      <h2 class="section">Cookie 与广告</h2>
-      <p>本站使用 Google AdSense 展示广告，并使用 Google Analytics（gtag.js）进行匿名访问统计。这两项服务可能会设置 Cookie，并在你同意的情况下处理用于广告目的的数据。首次访问时会出现 Cookie 同意横幅，你可以选择「仅必要」（不启用广告/统计 Cookie）或「接受」。你的选择会保存在本地，清除浏览器数据即可重置。Google 会按照其自身的隐私政策处理这些数据，你可以在 <a class="inline" href="https://adssettings.google.com" target="_blank" rel="noopener">adssettings.google.com</a> 管理或关闭个性化广告。</p>
-      <h2 class="section">数据控制者</h2>
-      <p>根据 GDPR（欧盟通用数据保护条例），本站的数据控制者为 Junping Koch，可通过<a class="inline" href="contact.html">联系页面</a>联系。</p>
-      <h2 class="section">处理依据与你的权利（GDPR）</h2>
-      <p>用于广告和统计的 Cookie 数据处理基于你的同意（GDPR 第6条第1款a项），你可以随时通过 Cookie 横幅或浏览器设置撤回同意。根据 GDPR，你享有访问权、更正权、删除权、限制处理权、数据可携带权以及反对权。由于本站没有用户账号系统，也没有服务器端数据库，这些权利在实践中主要涉及 Google 按其自身隐私政策处理的数据。你也有权向数据保护监管机构投诉。</p>
-      <h2 class="section">外部链接</h2>
-      <p>例如「Buy Me a Coffee」按钮，或指向 LinkedIn / 邮箱的链接，会跳转到有各自独立隐私政策的第三方服务，这部分我无法控制。</p>
-      <p>如果你对隐私问题有疑问，欢迎通过<a class="inline" href="contact.html">联系页面</a>联系我。</p>
+  <nav class="site-nav" aria-label="Primary navigation">
+    <div class="site-nav-inner">
+      <a class="brand" href="index.html">
+        <img class="brand-logo" src="images/logo-icon.png" alt="" width="500" height="353">
+        <span class="brand-text">Junping Koch</span>
+      </a>
+      <ul class="nav-links" id="primary-nav-links">
+        <li><a href="index.html#tools"><span data-lang="de">Tools</span><span data-lang="en">Tools</span><span data-lang="zh">工具</span></a></li>
+        <li><a href="index.html#watch"><span data-lang="de">Uhren</span><span data-lang="en">Watches</span><span data-lang="zh">腕表</span></a></li>
+        <li><a href="index.html#blog"><span data-lang="de">Blog</span><span data-lang="en">Blog</span><span data-lang="zh">博客</span></a></li>
+        <li><a href="tech-sales.html"><span data-lang="de">AI &amp; Tech Sales</span><span data-lang="en">AI &amp; Tech Sales</span><span data-lang="zh">AI 销售转型</span></a></li>
+        <li><a href="about.html"><span data-lang="de">Über mich</span><span data-lang="en">About</span><span data-lang="zh">关于我</span></a></li>
+        <li><a href="contact.html"><span data-lang="de">Kontakt</span><span data-lang="en">Contact</span><span data-lang="zh">联系</span></a></li>
+      </ul>
+      <div class="nav-controls">
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" class="lang-btn" data-set-lang="de" aria-pressed="false">DE</button>
+          <button type="button" class="lang-btn" data-set-lang="en" aria-pressed="false">EN</button>
+          <button type="button" class="lang-btn" data-set-lang="zh" aria-pressed="false">ZH</button>
+        </div>
+        <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Toggle color theme" aria-pressed="false">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+        </button>
+        <button type="button" id="nav-menu-btn" class="nav-menu-btn" aria-label="Toggle menu" aria-expanded="false" aria-controls="primary-nav-links">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
     </div>
-  </header>
-
-  <nav class="legal-nav">
-    <a href="index.html">Home · 首页</a>
-    <a href="about.html">About · 关于</a>
-    <a href="tech-sales.html">AI &amp; Tech Sales</a>
-    <a href="contact.html">Contact · 联系</a>
-    <a class="current" href="privacy.html">Privacy · 隐私</a>
-    <a href="terms.html">Terms · 条款</a>
-    <a href="impressum.html">Impressum · 法律声明</a>
   </nav>
-  <footer>© 2026 Junping Koch</footer>
-</div>
+
+  <div class="wrap--narrow">
+    <a class="back-link" href="index.html">
+      <span data-lang="de">← Zur Startseite</span>
+      <span data-lang="en">← Back to home</span>
+      <span data-lang="zh">← 返回首页</span>
+    </a>
+
+    <header class="page-card">
+      <h1>
+        <span data-lang="de">Datenschutzerklärung</span>
+        <span data-lang="en">Privacy Policy</span>
+        <span data-lang="zh">隐私政策</span>
+      </h1>
+      <p class="page-updated">
+        <span data-lang="de">Stand: August 2026</span>
+        <span data-lang="en">Last updated: August 2026</span>
+        <span data-lang="zh">最后更新：2026年8月</span>
+      </p>
+
+      <div data-lang="de">
+        <p>Diese Website (die Sammlung der unter junpingkoch-web.github.io verlinkten Tools sowie diese Unterseiten) wird von Junping Koch als privates Projekt betrieben. Es gibt keine Nutzerkonten und keine serverseitige Datenbank — alle Tools laufen als statische Seiten direkt in deinem Browser.</p>
+        <h2 class="section">Was gespeichert wird</h2>
+        <p>Deine Sprach- und Layout-Auswahl sowie eventuelle Entwürfe (z. B. im KI-Lebenslauf-Generator) werden ausschließlich im localStorage deines Browsers gespeichert und nie an einen Server übertragen. Du kannst diese Daten jederzeit über die Einstellungen deines Browsers löschen.</p>
+        <h2 class="section">Cookies &amp; Werbung</h2>
+        <p>Diese Website nutzt Google AdSense zur Anzeige von Werbung und Google Analytics (gtag.js) zur anonymisierten Besucherstatistik. Beide Dienste können Cookies setzen und, sofern du zustimmst, Daten zu Werbezwecken verarbeiten. Beim ersten Besuch erscheint ein Cookie-Banner, über das du wählen kannst zwischen „Nur essenziell" (keine Werbe-/Analyse-Cookies) und „Akzeptieren". Deine Wahl wird lokal gespeichert und kann durch Löschen der Browserdaten zurückgesetzt werden. Google verarbeitet dabei Daten gemäß den eigenen Datenschutzrichtlinien; personalisierte Werbung lässt sich unter <a href="https://adssettings.google.com" target="_blank" rel="noopener">adssettings.google.com</a> verwalten oder deaktivieren.</p>
+        <h2 class="section">Verantwortlicher</h2>
+        <p>Verantwortlich für die Datenverarbeitung im Sinne der DSGVO ist Junping Koch, erreichbar über die <a href="contact.html">Kontaktseite</a>.</p>
+        <h2 class="section">Rechtsgrundlage &amp; deine Rechte (DSGVO)</h2>
+        <p>Die Verarbeitung von Cookie-Daten für Werbung und Analyse erfolgt auf Grundlage deiner Einwilligung (Art. 6 Abs. 1 lit. a DSGVO), die du jederzeit über den Cookie-Banner oder deine Browsereinstellungen widerrufen kannst. Nach der DSGVO hast du das Recht auf Auskunft, Berichtigung, Löschung und Einschränkung der Verarbeitung deiner Daten, das Recht auf Datenübertragbarkeit sowie ein Widerspruchsrecht. Da diese Website ohne Nutzerkonten und ohne serverseitige Datenbank betrieben wird, betreffen diese Rechte in der Praxis vor allem die von Google gemäß dessen eigener Datenschutzrichtlinie verarbeiteten Daten. Du hast außerdem das Recht, dich bei einer Datenschutz-Aufsichtsbehörde zu beschweren.</p>
+        <h2 class="section">Externe Links</h2>
+        <p>Buttons wie „Buy Me a Coffee" oder Links zu LinkedIn/E-Mail führen zu externen Diensten mit eigenen Datenschutzrichtlinien, auf die ich keinen Einfluss habe.</p>
+        <p>Fragen zum Datenschutz beantworte ich gern über die <a href="contact.html">Kontaktseite</a>.</p>
+      </div>
+
+      <div data-lang="en">
+        <p>This website (the collection of tools linked from junpingkoch-web.github.io, and these subpages) is run by Junping Koch as a personal project. There are no user accounts and no server-side database — every tool is a static page that runs directly in your browser.</p>
+        <h2 class="section">What gets stored</h2>
+        <p>Your language and layout choices, and any drafts you create (e.g. in the AI Resume Builder), are stored only in your browser's localStorage and are never sent to a server. You can clear this data anytime through your browser settings.</p>
+        <h2 class="section">Cookies &amp; advertising</h2>
+        <p>This site uses Google AdSense to show ads and Google Analytics (gtag.js) for anonymized visitor statistics. Both can set cookies and, if you consent, process data for advertising purposes. On your first visit you'll see a cookie banner where you can choose "Essential only" (no ad/analytics cookies) or "Accept". Your choice is stored locally and can be reset by clearing your browser data. Google processes this data under its own privacy policies; you can manage or opt out of personalized advertising at <a href="https://adssettings.google.com" target="_blank" rel="noopener">adssettings.google.com</a>.</p>
+        <h2 class="section">Data controller</h2>
+        <p>The data controller responsible for processing under the GDPR is Junping Koch, reachable via the <a href="contact.html">contact page</a>.</p>
+        <h2 class="section">Legal basis &amp; your rights (GDPR)</h2>
+        <p>Cookie data for advertising and analytics is processed on the basis of your consent (Art. 6(1)(a) GDPR), which you can withdraw at any time via the cookie banner or your browser settings. Under the GDPR you have the right to access, rectify, erase, and restrict the processing of your data, the right to data portability, and the right to object. Since this site runs without user accounts or a server-side database, these rights in practice mainly concern data processed by Google under its own privacy policy. You also have the right to lodge a complaint with a data protection supervisory authority.</p>
+        <h2 class="section">External links</h2>
+        <p>Buttons like "Buy Me a Coffee" or links to LinkedIn/email lead to external services with their own privacy policies, which I have no control over.</p>
+        <p>Happy to answer privacy questions via the <a href="contact.html">contact page</a>.</p>
+      </div>
+
+      <div data-lang="zh">
+        <p>本站（junpingkoch-web.github.io 及其下属所有工具子页面）由 Junping Koch 作为个人项目运营。没有用户账号系统，也没有服务器端数据库——所有工具都是纯静态页面，直接在你的浏览器中运行。</p>
+        <h2 class="section">会保存什么</h2>
+        <p>你选择的语言、排版偏好，以及你在使用某些工具（例如 AI 简历生成器）时产生的草稿，只会保存在你浏览器本地的 localStorage 中，不会被传输到任何服务器。你可以随时通过浏览器设置清除这些数据。</p>
+        <h2 class="section">Cookie 与广告</h2>
+        <p>本站使用 Google AdSense 展示广告，并使用 Google Analytics（gtag.js）进行匿名访问统计。这两项服务可能会设置 Cookie，并在你同意的情况下处理用于广告目的的数据。首次访问时会出现 Cookie 同意横幅，你可以选择「仅必要」（不启用广告/统计 Cookie）或「接受」。你的选择会保存在本地，清除浏览器数据即可重置。Google 会按照其自身的隐私政策处理这些数据，你可以在 <a href="https://adssettings.google.com" target="_blank" rel="noopener">adssettings.google.com</a> 管理或关闭个性化广告。</p>
+        <h2 class="section">数据控制者</h2>
+        <p>根据 GDPR（欧盟通用数据保护条例），本站的数据控制者为 Junping Koch，可通过<a href="contact.html">联系页面</a>联系。</p>
+        <h2 class="section">处理依据与你的权利（GDPR）</h2>
+        <p>用于广告和统计的 Cookie 数据处理基于你的同意（GDPR 第6条第1款a项），你可以随时通过 Cookie 横幅或浏览器设置撤回同意。根据 GDPR，你享有访问权、更正权、删除权、限制处理权、数据可携带权以及反对权。由于本站没有用户账号系统，也没有服务器端数据库，这些权利在实践中主要涉及 Google 按其自身隐私政策处理的数据。你也有权向数据保护监管机构投诉。</p>
+        <h2 class="section">外部链接</h2>
+        <p>例如「Buy Me a Coffee」按钮，或指向 LinkedIn / 邮箱的链接，会跳转到有各自独立隐私政策的第三方服务，这部分我无法控制。</p>
+        <p>如果你对隐私问题有疑问，欢迎通过<a href="contact.html">联系页面</a>联系我。</p>
+      </div>
+    </header>
+
+    <footer class="site-footer">
+      <div class="footer-social" aria-label="Social and support links">
+        <a href="https://www.linkedin.com/in/junpingkoch1978" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+          LinkedIn
+        </a>
+        <a href="https://github.com/junpingkoch-web" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+          GitHub
+        </a>
+        <a href="https://outlook.live.com/mail/0/deeplink/compose?to=junping.koch78@outlook.com" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg>
+          Email
+        </a>
+        <a href="https://www.buymeacoffee.com/junping.koch" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 8h1a4 4 0 0 1 0 8h-1"/><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/><line x1="6" y1="1" x2="6" y2="4"/><line x1="10" y1="1" x2="10" y2="4"/><line x1="14" y1="1" x2="14" y2="4"/></svg>
+          Buy Me a Coffee
+        </a>
+      </div>
+      <nav class="legal-nav" aria-label="Footer navigation">
+        <a href="index.html"><span data-lang="de">Startseite</span><span data-lang="en">Home</span><span data-lang="zh">首页</span></a>
+        <a href="about.html"><span data-lang="de">Über mich</span><span data-lang="en">About</span><span data-lang="zh">关于我</span></a>
+        <a href="tech-sales.html"><span data-lang="de">AI &amp; Tech Sales</span><span data-lang="en">AI &amp; Tech Sales</span><span data-lang="zh">AI 销售转型</span></a>
+        <a href="contact.html"><span data-lang="de">Kontakt</span><span data-lang="en">Contact</span><span data-lang="zh">联系</span></a>
+        <a class="is-current" href="privacy.html"><span data-lang="de">Datenschutz</span><span data-lang="en">Privacy</span><span data-lang="zh">隐私政策</span></a>
+        <a href="terms.html"><span data-lang="de">Nutzungsbedingungen</span><span data-lang="en">Terms</span><span data-lang="zh">使用条款</span></a>
+        <a href="impressum.html"><span data-lang="de">Impressum</span><span data-lang="en">Legal Notice</span><span data-lang="zh">法律声明</span></a>
+      </nav>
+      <p class="footer-copy">© 2026 Junping Koch</p>
+    </footer>
+  </div>
+  <script src="site.js" defer></script>
 </body>
 </html>
