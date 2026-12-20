@@ -19,12 +19,16 @@ GitHub: https://github.com/junpingkoch-web
   https://junpingkoch-web.github.io/timezone-planner/
 - AI Resume Builder — trilingual (zh/en/de) resume generator, template-based, five layouts
   https://junpingkoch-web.github.io/ai-resume-builder/
-- Zodiac & Stars — Chinese zodiac + Western star sign calculator (1900-2026)
+- Zodiac & Stars — Chinese zodiac + Western star sign calculator (1900-2027)
   https://junpingkoch-web.github.io/zodiac-stars/
 - Random Group Generator — splits a pasted name list into random fair groups
   https://junpingkoch-web.github.io/random-grouping-website/
-- Countdown Studio — minute timer plus a date countdown, bilingual EN/DE
+- Countdown Studio — minute timer plus a date countdown, bilingual EN/DE (includes Pomodoro Timer and Christmas Countdown sub-apps)
   https://junpingkoch-web.github.io/countdown-timer-app/
+  https://junpingkoch-web.github.io/countdown-timer-app/pomodoro/
+  https://junpingkoch-web.github.io/countdown-timer-app/christmas-countdown/
+- Personal Finance Planner — trilingual budgeting sheet for income, fixed expenses, savings goals, and currency selection
+  https://junpingkoch-web.github.io/personal-finance-planner/
 - Alpine Route Planner — Swiss lake-hike day trips combining live weather, ferry schedules, gear checklist
   https://junpingkoch-web.github.io/alpine-route-planner/
 - Swiss City Guide — travel-style/companion-aware guides for Zurich, Geneva, Basel, Bern, Lucerne, Lugano

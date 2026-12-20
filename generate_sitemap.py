@@ -35,6 +35,7 @@ SIBLING_REPOS = [
     (SIBLINGS_DIR / "ai-resume-builder", "0.8", "weekly"),
     (SIBLINGS_DIR / "alpine-route-planner", "0.8", "weekly"),
     (SIBLINGS_DIR / "Europe-Travel-Watch-Duty-Free-Calculator", "0.8", "weekly"),
+    (SIBLINGS_DIR / "personal-finance-planner", "0.8", "weekly"),
     (SIBLINGS_DIR / "random-grouping-website", "0.8", "weekly"),
     (SIBLINGS_DIR / "swiss-city-guide", "0.8", "weekly"),
     (SIBLINGS_DIR / "timezone-planner", "0.8", "weekly"),
