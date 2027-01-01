@@ -84,6 +84,7 @@
   }
 
   function initCookieBanner() {
+    if (typeof window.__tcfapi === 'function') return;
     var saved = null;
     try { saved = localStorage.getItem(CONSENT_KEY); } catch (e) {}
     if (saved === 'granted' || saved === 'denied') return;

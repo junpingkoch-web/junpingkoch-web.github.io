@@ -48,12 +48,7 @@ SIBLING_REPOS = [
 # Sub-pages inside a sibling repo that deserve their own sitemap entry, keyed by the
 # repo's local folder name. Only added if the sub-page's own index.html actually
 # exists on disk - never guessed.
-SUB_PAGES = {
-    "countdown-timer-app": [
-        ("christmas-countdown", "0.6", "monthly"),
-        ("pomodoro", "0.6", "monthly"),
-    ],
-}
+SUB_PAGES = {}
 
 # watch-guide-blog: Hugo site, has its own generated sitemap - only list its home page.
 WATCH_GUIDE_BLOG = ("watch-guide-blog", "0.9", "weekly")
@@ -62,7 +57,6 @@ WATCH_GUIDE_BLOG = ("watch-guide-blog", "0.9", "weekly")
 ROOT_PAGES = [
     ("", "1.0", "weekly"),
     ("about.html", "0.5", "monthly"),
-    ("tech-sales.html", "0.6", "monthly"),
     ("contact.html", "0.5", "monthly"),
     ("privacy.html", "0.3", "monthly"),
     ("terms.html", "0.3", "monthly"),
